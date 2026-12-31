@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pournami-yadav-343b0a409"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/pournami-muntha-896760353"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:pournamiyadav7@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://leetcode.com/u/Pournami938"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
   <a href="https://www.hackerrank.com/profile/23eg105d57"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
@@ -109,8 +109,9 @@ I'm looking for a **software developer / backend / full-stack** role where I can
 ## 📫 Contact
 
 - 📧 Email: [pournamiyadav7@gmail.com](mailto:pournamiyadav7@gmail.com)
-- 💼 LinkedIn: [pournami-yadav-343b0a409](https://www.linkedin.com/in/pournami-yadav-343b0a409)
-- 🧩 LeetCode: [Pournami938](https://leetcode.com/u/Pournami938)
-- 🏅 HackerRank: [23eg105d57](https://www.hackerrank.com/profile/23eg105d57)
+- 💼 LinkedIn: [linkedin.com/in/pournami-muntha-896760353](https://www.linkedin.com/in/pournami-muntha-896760353)
+- 🧩 LeetCode: [leetcode.com/u/Pournami938](https://leetcode.com/u/Pournami938)
+- 🏅 HackerRank: [hackerrank.com/profile/23eg105d57](https://www.hackerrank.com/profile/23eg105d57)
+- 🐙 GitHub: [github.com/pournamimuntha123](https://github.com/pournamimuntha123)
 
 <p align="center"><i>Thanks for visiting my profile — feel free to reach out! 😊</i></p>
